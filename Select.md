@@ -1,5 +1,3 @@
-## Select
-
 Select specifies the kind of data we want to get.
 
 Include column names that you wish to select from the table.  
