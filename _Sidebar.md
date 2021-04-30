@@ -1,6 +1,5 @@
 ### Contents
 - [**Getting started**](https://github.com/notshi/dquery/wiki/Getting-started)
-  - [Data formats](https://github.com/notshi/dquery/wiki/Getting-started#data-formats)
   - [Commands](https://github.com/notshi/dquery/wiki/Commands)
     - [Select](https://github.com/notshi/dquery/wiki/Select)
     - [From](https://github.com/notshi/dquery/wiki/From)
