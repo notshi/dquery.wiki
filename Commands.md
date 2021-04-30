@@ -1,5 +1,3 @@
-## Commands
-
 You can more or less figure out what a query does by reading it like a sentence.  
 And just like a sentence, you can write out a whole query in a single line as linebreaks in these examples are mostly for legibility purposes.
 
