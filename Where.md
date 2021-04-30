@@ -1,5 +1,3 @@
-## Where
-
 At its most basic, Where is used to get data that fulfills a specified condition.  
 For most queries, we do this by specifying the xpath of an element in `root`.  
 
