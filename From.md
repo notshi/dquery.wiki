@@ -1,5 +1,3 @@
-## From
-
 Tables are where the data is stored and From specifies which tables to look at to get them.
 
 For most queries, we are only looking at the `xson` table.  
