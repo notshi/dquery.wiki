@@ -1,5 +1,5 @@
 ### Contents
-- [:tada: **Introduction**](https://github.com/notshi/dquery/wiki)
+- [**Introduction**](https://github.com/notshi/dquery/wiki)
 - [**Getting started**](https://github.com/notshi/dquery/wiki/Getting-started)
   - [Commands](https://github.com/notshi/dquery/wiki/Commands)
     - [Select](https://github.com/notshi/dquery/wiki/Select)
@@ -9,7 +9,7 @@
     - [Group by](https://github.com/notshi/dquery/wiki/Group-by)
     - [Order by](https://github.com/notshi/dquery/wiki/Order-by)
 - [**Basic Queries**](https://github.com/notshi/dquery/wiki/Basic-queries)
-- [:sparkles: **Recipes**](https://github.com/notshi/dquery/wiki/Recipes)
+- [**Recipes**](https://github.com/notshi/dquery/wiki/Recipes)
   - [Display count of certain element in org file](#display-count-of-certain-element-in-org-file)
   - [Look for similar `iati-identifier` using a wildcard `%`](#look-for-similar-iati-identifier-using-a-wildcard-)
   - [Filtering on custom namespace elements](#filtering-on-custom-namespace-elements)
