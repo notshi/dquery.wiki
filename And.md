@@ -1,5 +1,3 @@
-## And
-
 Adds additional limits to the current query to narrow the results.  
 
 You can use the following operators to enhance a query.
