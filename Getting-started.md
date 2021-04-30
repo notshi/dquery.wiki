@@ -1,5 +1,3 @@
-# Getting started
-
 The current interface is sparse and consists of two panels; the editor on the left and the console on the right.  
 There are four buttons above these panels which perform various things.
 
