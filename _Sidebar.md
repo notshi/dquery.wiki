@@ -1,5 +1,4 @@
 ### Contents
-***
 - [**Introduction**](https://github.com/notshi/dquery/wiki)
 - [**Getting started**](https://github.com/notshi/dquery/wiki/Getting-started)
   - [Commands](https://github.com/notshi/dquery/wiki/Commands)
